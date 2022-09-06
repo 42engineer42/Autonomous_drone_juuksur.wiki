@@ -70,6 +70,10 @@ Might need to empty `Software/juuksur2.1/JuuksurStm32/build/` but the directory 
 **PB9** – USART3_TX  
 **PB8** – USART3_RX
 
+## Notes
+
+* IF you reprogram any of the **SDIO pins**. Add while loop into flash.sh and while connected (and running flash.sh) short the 5v and GND of the chip (**for a split second**)  
+
 
 
 
