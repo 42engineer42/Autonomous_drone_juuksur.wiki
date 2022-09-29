@@ -14,6 +14,19 @@
 ## Unintended consequences
 * Bigger PCB footprint
 
+## MCU
+
+| **Param** | **[STM32L151RET6](https://ee.farnell.com/stmicroelectronics/stm32l151ret6/mcu-32bit-cortex-m3-32mhz-lqfp/dp/2469607)** | **[STM32L152RET6](https://ee.farnell.com/stmicroelectronics/stm32l152ret6/mcu-32bit-cortex-m3-32mhz-lqfp/dp/2469628)** | **[STM32F303RDT6](https://ee.farnell.com/stmicroelectronics/stm32f303rdt6/mcu-32bit-cortex-m4-72mhz-lqfp/dp/2488300?ost=stm32f303rdt6)** |
+|---|---|---|---|
+| **Core** | ARM Cortex-M3 32MHz | ARM Cortex-M3 32MHz | ARM Cortex-M4 72MHz |
+| **Voltage Range** | 1.65V - 3.60V | 1.65V - 3.60V | 2.00V - 3.60V |
+| **eeprom** | 16384 B | 16384 B | 0 |
+| **flash** | 512 KB | 512 KB | 384KB |
+| **ADC** | 21xADC 12-bit | 21xADC 12-bit | 22xADC 12-bit |
+| **Comparator** | 2 | 2 | 7 |
+| **OPAMP** | 2 | 2 | 4 |
+| **Timer** | Timer 32-bit  8xTimer 16-bit | Timer 32-bit  8xTimer 16-bit | Timer 32-bit  9xTimer 16-bit |
+| **I2C** | 2 ch | 2 ch | 3 ch |
 
 
 
