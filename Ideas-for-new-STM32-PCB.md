@@ -6,6 +6,11 @@
 * Most capacitors moved beneath the board (Careful not to touch the camera cable (noise))
 * If possible more pins brought to the edges of the board
 
+### LED
+* [25-7524](https://ee.farnell.com/mcm/25-7524/addressable-rgb-leds-smd5050-10/dp/2801875?st=addressible%20led)
+* [datasheet](https://www.farnell.com/datasheets/2329775.pdf)
+* [Capacitor](https://electronics.stackexchange.com/questions/548666/individual-ws2812b-circuit-do-i-need-a-capacitor-power-distribution)
+
 ## Nice to have
 * Addressable LEDs
 * Bigger connectors
