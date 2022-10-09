@@ -1,10 +1,13 @@
 ## Ideas
 * Locking connectors
-* Passthrough hole for camera cable.
+* Passthrough hole for camera cable. (Careful so the cable doesn't pass near capacitors or inductors)
 * Actual SMD connectors
 * Reconfigured pinout and traces
 * Most capacitors moved beneath the board (Careful not to touch the camera cable (noise))
 * If possible more pins brought to the edges of the board
+* Addressable LEDs
+* More unused pins brought to connectors
+* All SMD components on the same side (for hotplate soldering)
 
 ### LED
 * [25-7524](https://ee.farnell.com/mcm/25-7524/addressable-rgb-leds-smd5050-10/dp/2801875?st=addressible%20led)
@@ -12,7 +15,6 @@
 * [Capacitor](https://electronics.stackexchange.com/questions/548666/individual-ws2812b-circuit-do-i-need-a-capacitor-power-distribution)
 
 ## Nice to have
-* Addressable LEDs
 * Bigger connectors
 * Support for different Flight Controller connections (Pins brought out)
 
