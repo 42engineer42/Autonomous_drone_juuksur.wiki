@@ -23,6 +23,8 @@
 
 ## MCU
 
+We chose **[STM32L152RET6](https://ee.farnell.com/stmicroelectronics/stm32l152ret6/mcu-32bit-cortex-m3-32mhz-lqfp/dp/2469628)** because it had the required GPIO connections, memory capacity and speed. Also the price difference between it and [STM32L151RET6](https://ee.farnell.com/stmicroelectronics/stm32l151ret6/mcu-32bit-cortex-m3-32mhz-lqfp/dp/2469607) was small enough that we chose the one that had LCD capabilities. This was the best option we had because of the chip shortage.
+
 | **Param** | **[STM32L151RET6](https://ee.farnell.com/stmicroelectronics/stm32l151ret6/mcu-32bit-cortex-m3-32mhz-lqfp/dp/2469607)** | **[STM32L152RET6](https://ee.farnell.com/stmicroelectronics/stm32l152ret6/mcu-32bit-cortex-m3-32mhz-lqfp/dp/2469628)** | **[STM32F303RDT6](https://ee.farnell.com/stmicroelectronics/stm32f303rdt6/mcu-32bit-cortex-m4-72mhz-lqfp/dp/2488300?ost=stm32f303rdt6)** |
 |---|---|---|---|
 | **Core** | ARM Cortex-M3 32MHz | ARM Cortex-M3 32MHz | ARM Cortex-M4 72MHz |
