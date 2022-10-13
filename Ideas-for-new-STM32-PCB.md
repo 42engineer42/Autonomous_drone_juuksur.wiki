@@ -9,14 +9,18 @@
 * More unused pins brought to connectors
 * All SMD components on the same side (for hotplate soldering)
 
+## Nice to have
+* Bigger connectors
+* Support for different Flight Controller connections (Pins brought out)
+
 ### LED
 * [25-7524](https://ee.farnell.com/mcm/25-7524/addressable-rgb-leds-smd5050-10/dp/2801875?st=addressible%20led)
 * [datasheet](https://www.farnell.com/datasheets/2329775.pdf)
 * [Capacitor](https://electronics.stackexchange.com/questions/548666/individual-ws2812b-circuit-do-i-need-a-capacitor-power-distribution)
 
-## Nice to have
-* Bigger connectors
-* Support for different Flight Controller connections (Pins brought out)
+### Voltage Regulator
+* [LT1767EMS8-3.3#PBF](https://www.digikey.ee/en/products/detail/analog-devices-inc/LT1767EMS8-3-3-PBF/889281)
+* [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/1767fb.pdf)
 
 ## Unintended consequences
 * Bigger PCB footprint
