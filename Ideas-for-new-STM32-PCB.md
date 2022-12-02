@@ -42,4 +42,38 @@ We chose **[STM32L152RET6](https://www.farnell.com/datasheets/2308905.pdf)** bec
 | **I2C** | 2 ch | 2 ch | 3 ch |
 
 
+## Implementation
+
+We were unable to get the chips directly from any retailer so we used [NUCLEO-L152RE](https://www.st.com/content/ccc/resource/technical/document/data_brief/c8/3c/30/f7/d6/08/4a/26/DM00105918.pdf/files/DM00105918.pdf/jcr:content/translations/en.DM00105918.pdf)   
+
+### NEW PCB
+
+The purpose of the board is to facilitate data transferring between different components.  
+The new PCB has as many connectors as possible.  
+Most connectors have spares to make debugging easier and to create possible expansions for new sensors.  
+There is a GPIO connector that has few extra GPIOs brought out, but two of the pins are capable of USB.  
+
+Hole in the middle of the board is used for the Flight controller stack. This should allow the mounted electronics to remain lower.  
+
+### Questions
+Why 4 layer?  
+Because the board has so many connections while very little surface area it is required to make the routing possible.
+
+Why ground on the outside?  
+Ground layer on the outside helps minimizing the interference.  
+
+Why 5V and 3.3V in the middle?  
+To reduce the amount of traces required it was optimal to have the sources as close as possible.
+
+Why are the crystal oscillator and normal oscillator so close to the MCU?  
+Noise affects the oscillators allot so it is critical that the oscillators (and their capacitors) are as close as possible.  
+
+Why do the LEDs have so many vias?  
+The LEDs may require considerable amount of current so to be safe we added extra vias.  
+
+
+
+
+
+
 
