@@ -45,15 +45,20 @@ We chose **[STM32L152RET6](https://www.farnell.com/datasheets/2308905.pdf)** bec
 ## Implementation
 
 We were unable to get the chips directly from any retailer so we used [NUCLEO-L152RE](https://www.st.com/content/ccc/resource/technical/document/data_brief/c8/3c/30/f7/d6/08/4a/26/DM00105918.pdf/files/DM00105918.pdf/jcr:content/translations/en.DM00105918.pdf)   
+This nucleo comes with identical MCUs so we desoldered them when we needed.  
+
 
 ### NEW PCB
 
 The purpose of the board is to facilitate data transferring between different components.  
 The new PCB has as many connectors as possible.  
 Most connectors have spares to make debugging easier and to create possible expansions for new sensors.  
-There is a GPIO connector that has few extra GPIOs brought out, but two of the pins are capable of USB.  
+There is a GPIO connector that has few extra GPIOs brought out, but two of the pins are also capable of USB.  
 
-Hole in the middle of the board is used for the Flight controller stack. This should allow the mounted electronics to remain lower.  
+Hole in the middle of the board is used for the Flight controller stack. This should allow the mounted electronics to closer to the center of gravity.  
+Initially there were 6 PCBs.  
+While the nucleos that were bought might have desired components initial design used separately bought components.  
+
 
 ### Questions
 Why 4 layer?  
@@ -70,6 +75,15 @@ Noise affects the oscillators allot so it is critical that the oscillators (and 
 
 Why do the LEDs have so many vias?  
 The LEDs may require considerable amount of current so to be safe we added extra vias.  
+
+Why are all the components on the same side?
+This makes it easier to use reflow hotplates for soldering. While two sided PCB might be smaller it's preferred to just use more layers since the comfort of soldering is worth it.   
+
+## Mistakes
+* The inductor was planned to have 0402 footprint which is too small. (Allium default inductor footprint size)
+* Optic flow sensors appear to have more options that use UART rather than the planned SPI interface.
+
+
 
 
 
