@@ -4,7 +4,11 @@ To solve the performance issues one option was to optimize the existing code. Si
 Currently under consideration are:  
 * Nvidia Jetson Nano
 * Beaglebone AI 64
+* Beagle Black wireless 
 * Asus Tinker Board 2
 * Asus Tinker Board 2s
 
-I haven't considered all the specs yet but the Nvidia Jetson Nano seems like a really good option 
+I haven't considered all the specs yet but the Nvidia Jetson Nano seems like a really good option. If using Jetson it's important to utilize Vulkan because there is significant performance improvements over OpenGL.    
+Asus boards should be able to run Android do the performance which might provide better performance. Also the Asus boards CPU has more power than RPi (Jetson does not).  
+
+This change will probably require change in camera as well.
